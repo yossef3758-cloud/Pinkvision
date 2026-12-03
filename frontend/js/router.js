@@ -1,0 +1,100 @@
+/**
+ * Lab route registry & navigation metadata.
+ */
+export const LAB_ROUTES = [
+  {
+    id: 'overview',
+    group: 'Workspace',
+    title: 'Studio Overview',
+    shortTitle: 'Overview',
+    badge: 'Home',
+    icon: '◈',
+    description: 'Explore all 9 interactive multimedia processing laboratories and launch any experiment.',
+  },
+  {
+    id: 'oop',
+    group: 'Foundations',
+    title: 'Python & OOP Lab',
+    shortTitle: 'Python & OOP',
+    badge: 'Lab 1',
+    icon: '{}',
+    description: 'Inspect live NumPy pixel RGB/BGR matrices and compose object-oriented ImageFilter pipelines.',
+  },
+  {
+    id: 'sound',
+    group: 'Foundations',
+    title: 'Digital Sound Lab',
+    shortTitle: 'Digital Sound',
+    badge: 'Lab 2',
+    icon: '∿',
+    description: 'Synthesize sine tones, test Nyquist sampling & aliasing, quantize amplitude, and audition DAC audio.',
+  },
+  {
+    id: 'image-basics',
+    group: 'Foundations',
+    title: 'Digital Image Processing Lab',
+    shortTitle: 'Image Basics',
+    badge: 'Lab 3',
+    icon: '▣',
+    description: 'Convert RGB to Grayscale, apply binary thresholding, crop, resize, rotate, and inspect the BGR trap.',
+  },
+  {
+    id: 'histogram',
+    group: 'Analysis & Color',
+    title: 'Histogram Lab',
+    shortTitle: 'Histograms',
+    badge: 'Lab 4',
+    icon: '▥',
+    description: 'Analyze grayscale and RGB channel distributions with adjustable bins and ROI region masking.',
+  },
+  {
+    id: 'color-models',
+    group: 'Analysis & Color',
+    title: 'Color Models Lab',
+    shortTitle: 'Color Models',
+    badge: 'Lab 5',
+    icon: '◐',
+    description: 'Separate CMY, CMYK ink plates, and HSV channels with lossless verification and a live pixel calculator.',
+  },
+  {
+    id: 'quantization',
+    group: 'Compression & Transforms',
+    title: 'Image Quantization Lab',
+    shortTitle: 'Quantization',
+    badge: 'Lab 6',
+    icon: '▤',
+    description: 'Reduce bit depth from 8-bit down to 1-bit, compare banding artifacts, and measure MSE/PSNR.',
+  },
+  {
+    id: 'dct',
+    group: 'Compression & Transforms',
+    title: 'DCT & IDCT Lab',
+    shortTitle: 'DCT & IDCT',
+    badge: 'Lab 7',
+    icon: '⊞',
+    description: 'Transform 8x8 pixel blocks to frequency space, threshold coefficients, and inspect reconstructed blocks.',
+  },
+  {
+    id: 'wavelet',
+    group: 'Compression & Transforms',
+    title: 'Wavelet Transform Lab',
+    shortTitle: 'Wavelets',
+    badge: 'Lab 8',
+    icon: '❖',
+    description: 'Decompose and reconstruct images with Haar and db5 wavelets, detail thresholding, and 2x2 Haar math.',
+  },
+  {
+    id: 'pinkvision',
+    group: 'Signature Studio',
+    title: 'PinkVision 11-Op Classic',
+    shortTitle: 'PinkVision 11',
+    badge: '11 Ops',
+    icon: '★',
+    featured: true,
+    description: 'Dedicated studio preserving all 11 original algorithms from PinkVision_Image_Processing_Studio.ipynb.',
+  },
+];
+
+export function getLabMeta(id) {
+  return LAB_ROUTES.find((r) => r.id === id) || LAB_ROUTES[0];
+}
